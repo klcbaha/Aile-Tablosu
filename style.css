@@ -1,0 +1,167 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  flex: 1;
+  background: #111;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.frame {
+  flex-grow: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  border: 10px solid #3c2f23;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #4a3b2a, #2e261e);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 215, 0, 0.15),
+    rgba(255, 215, 0, 0.4),
+    rgba(255, 215, 0, 0.15)
+  );
+  background-size: 300% 300%;
+  animation: goldGlow 5s linear infinite;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+@keyframes goldGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.mat {
+  background: #1b1b1b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.foto-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.hotspot {
+  position: absolute;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transform: translate(-50%, -50%);
+  width: 6.5%;
+  height: 6.5%;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 50%;
+}
+
+.hotspot:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.35);
+}
+
+body.debug-hotspots .hotspot {
+  outline: 1px dashed red;
+}
+
+.hotspot.flash {
+  box-shadow: 0 0 25px 10px rgba(255, 255, 150, 0.6);
+  background-color: rgba(255, 255, 200, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+#popup {
+  position: absolute;
+  background: rgba(0,0,0,0.85);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  pointer-events: none;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  z-index: 100;
+}
+#popup.show {
+  opacity: 1;
+}
+
+.isimler {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.isim {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.isim:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.controls {
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1rem;
+  font-style: italic;
+  opacity: 0.95;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  box-shadow: 0 -5px 15px rgba(255, 255, 255, 0.08);
+}
+footer p {
+  margin: 0;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head> 
+ <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aile Tablosu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h2>Aile Tablosu</h2>
+
+  <div class="controls">
+    <label><input type="checkbox" id="toggleDebug"> Hotspot kutularını göster</label>
+  </div>
+
+  <div class="frame">
+    <div class="mat">
+      <div class="foto-wrap">
+        <img src="aile.jpg" alt="7 kişilik aile fotoğrafı" class="foto" id="foto"/>
+
+        <button class="hotspot" data-label="Baba"
+          style="top: 32.6%; left: 31.4%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Kız"
+          style="top: 54.7%; left: 31.9%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Büyükanne"
+          style="top: 38.8%; left: 42.9%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Oğul (Küçük)"
+          style="top: 41.6%; left: 51.5%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Anne"
+          style="top: 25%; left: 56.1%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Büyükbaba"
+          style="top: 36.9%; left: 64.4%; width: 6.5%; height: 6.5%;"></button>
+        <button class="hotspot" data-label="Oğul (Büyük)"
+          style="top: 46.6%; left: 76.2%; width: 6.5%; height: 6.5%;"></button>
+      </div>
+
+      <div class="isimler">
+        <div class="isim">👨 Baba</div>
+        <div class="isim">👧 Kız</div>
+        <div class="isim">👵 Büyükanne</div>
+        <div class="isim">👦 Oğul (Küçük)</div>
+        <div class="isim">👩 Anne</div>
+        <div class="isim">👴 Büyükbaba</div>
+        <div class="isim">👦 Oğul (Büyük)</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="popup"></div>
+
+  <footer>
+    <p>© Hamza Baha Kılıç tarafından hazırlanmıştır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
